@@ -1,6 +1,6 @@
 [project]
 name = "bit-string-notation"
-version = "0.1.0"
+version = "0.1.1"
 description = "Converts strings of bits into number lists, adding a chosen offset to each value."
 requires-python = ">=3.10"
 dependencies = []
